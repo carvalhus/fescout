@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luis Felipe Carvalho · Scouting</title>
+<meta name="claude:search" content="Portfólio profissional de scouting e análise de jogo, em português de Portugal e inglês. Mostra perfil, competências, método de recrutamento e uma galeria de relatórios de jogadores e de oposição que abrem num visualizador protegido. Visual escuro em azul-marinho com linhas de giz, ao estilo de uma app desportiva.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Plan: deep pitch green ground, chalk ink, signal-coral accent. Fixed night palette in every theme. */
+:root{color-scheme:dark;--bg:#0a1a33;--bg2:#0e2242;--card:#132b52;--line:rgba(240,238,228,.14);--ink:#f2f0e8;--mute:#b3bfd3;--acc:#3d7bff;--chalk:#e8edf6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,48px);font-weight:800}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.lead{color:var(--mute);max-width:62ch;font-size:17px;margin:12px 0 0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+img,canvas{-webkit-user-drag:none;user-select:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media print{body{display:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:rgba(10,26,51,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.mono{width:40px;height:40px;border-radius:12px;background:#0a1a33 url(foto.jpg) center/cover;border:2px solid var(--acc);flex:none}
+.brand{font:700 19px "Barlow Condensed",sans-serif;white-space:nowrap}
+.links{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+.links a{text-decoration:none;color:var(--mute);padding:10px 12px;border-radius:10px;white-space:nowrap;font-weight:500}
+.links a:hover{color:var(--ink);background:var(--bg2)}
+.lang{display:flex;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:3px;flex:none}
+.lang button{border:0;background:none;padding:8px 12px;border-radius:9px;font-weight:600;min-height:38px;color:var(--mute)}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:760px){.links{display:none}.lang{margin-left:auto}}
+</style>
+<nav><div class="wrap">
+  <span class="mono" aria-hidden="true"></span><span class="brand">Luis Felipe Carvalho</span>
+  <div class="links">
+    <a href="#perfil" data-i="nav1">Perfil</a><a href="#competencias" data-i="nav2">Competências</a><a href="#metodo" data-i="nav3">Método</a><a href="#relatorios" data-i="nav4">Relatórios</a><a href="#contacto" data-i="nav5">Contacto</a>
+  </div>
+  <div class="lang" role="group" aria-label="Idioma / Language">
+    <button id="lpt" aria-pressed="true">PT</button><button id="len" aria-pressed="false">EN</button>
+  </div>
+</div></nav>
+
+<style>
+.hero{padding:40px 0 56px;background:radial-gradient(120% 80% at 80% 10%,#173a6e 0,var(--bg) 60%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;color:var(--chalk);background:var(--bg2);border:1px solid var(--line);padding:6px 12px;border-radius:999px;font-size:14px}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.hero h1{font-size:clamp(46px,8vw,92px);font-weight:800;margin:18px 0 10px;letter-spacing:-.5px}
+.role{font:600 clamp(20px,2.6vw,26px) "Barlow Condensed",sans-serif;color:var(--chalk)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:28px}
+.kpi{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:14px}
+.kpi b{display:block;font:800 36px/1 "Barlow Condensed",sans-serif;color:var(--ink)}
+.kpi span{font-size:13px;color:var(--mute)}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:14px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--bg2)}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.pitch{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 60px rgba(0,0,0,.35))}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="hero"><div class="wrap">
+  <div>
+    <span class="tag"><i></i><span data-i="avail">Scouting · Análise de jogo · Dados</span></span>
+    <h1>Luis Felipe Carvalho</h1>
+    <div class="role" data-i="role">Scout e analista de jogo com base em dados</div>
+    <p class="lead" data-i="intro">Observo jogadores e equipas, presencialmente e em vídeo, e transformo o que vejo em relatórios claros para decisões de recrutamento. A formação em Ciência de Dados e Business Intelligence dá ao olhar de campo uma camada analítica.</p>
+    <div class="kpis">
+      <div class="kpi"><b>7</b><span data-i="k1">relatórios publicados</span></div>
+      <div class="kpi"><b>3</b><span data-i="k2">países: BR · PT · FR</span></div>
+      <div class="kpi"><b>5</b><span data-i="k3">competições observadas</span></div>
+      <div class="kpi"><b>13→1</b><span data-i="k4">funil de recrutamento</span></div>
+    </div>
+    <div class="cta"><a class="btn p" href="#relatorios" data-i="cta1">Ver relatórios</a><a class="btn" href="#contacto" data-i="cta2">Contactar</a></div>
+  </div>
+  <svg class="pitch" viewBox="0 0 400 560" role="img" aria-label="Mapa de observação: posições dos jogadores analisados">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d4680"/><stop offset="1" stop-color="#102a55"/></linearGradient></defs>
+    <rect x="10" y="10" width="380" height="540" rx="22" fill="url(#g)"/>
+    <g fill="rgba(255,255,255,.035)"><rect x="10" y="10" width="380" height="54"/><rect x="10" y="118" width="380" height="54"/><rect x="10" y="226" width="380" height="54"/><rect x="10" y="334" width="380" height="54"/><rect x="10" y="442" width="380" height="54"/></g>
+    <g fill="none" stroke="#e9f0e6" stroke-opacity=".7" stroke-width="2">
+      <rect x="30" y="30" width="340" height="500" rx="4"/><line x1="30" y1="280" x2="370" y2="280"/><circle cx="200" cy="280" r="48"/>
+      <rect x="110" y="30" width="180" height="78"/><rect x="155" y="30" width="90" height="30"/><path d="M165 108a40 40 0 0 0 70 0"/>
+      <rect x="110" y="452" width="180" height="78"/><rect x="155" y="500" width="90" height="30"/><path d="M165 452a40 40 0 0 1 70 0"/>
+    </g>
+    <g font-family="Barlow Condensed,sans-serif" font-weight="700" font-size="15" text-anchor="middle">
+      <g><circle cx="315" cy="130" r="13" fill="#3d7bff" stroke="#e8edf6" stroke-width="2"/><text x="315" y="162" fill="#f2f0e8">Kauan Toledo</text><text x="315" y="178" fill="#b3bfd3" font-size="12" font-weight="600">ED · Botafogo</text></g>
+      <g><circle cx="200" cy="200" r="13" fill="#3d7bff" stroke="#e8edf6" stroke-width="2"/><text x="200" y="232" fill="#f2f0e8">Dodô</text><text x="200" y="248" fill="#b3bfd3" font-size="12" font-weight="600">MO · Náutico</text></g>
+      <g><circle cx="128" cy="300" r="13" fill="#3d7bff" stroke="#e8edf6" stroke-width="2"/><text x="128" y="332" fill="#f2f0e8">Jordan Morel</text><text x="128" y="348" fill="#b3bfd3" font-size="12" font-weight="600">B2B · Orléans</text></g>
+      <g><circle cx="272" cy="330" r="13" fill="#3d7bff" stroke="#e8edf6" stroke-width="2"/><text x="272" y="362" fill="#f2f0e8">Cristiano</text><text x="272" y="378" fill="#b3bfd3" font-size="12" font-weight="600">MC · Atlético-GO</text></g>
+      <g><circle cx="150" cy="430" r="13" fill="#3d7bff" stroke="#e8edf6" stroke-width="2"/><text x="150" y="400" fill="#f2f0e8">Hiury</text><text x="150" y="414" fill="#b3bfd3" font-size="12" font-weight="600" dy="0">DCE · Macaé</text></g>
+    </g>
+  </svg>
+</div></header>
+
+<style>
+#perfil{background:var(--bg2);border-block:1px solid var(--line)}
+.pgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;margin-top:28px}
+.idc{background:linear-gradient(160deg,#1a3a6b,#0e2242);border:1px solid var(--line);border-radius:24px;padding:24px;position:relative;overflow:hidden}
+.idc .top{display:flex;gap:16px;align-items:center}
+.av{width:96px;height:96px;border-radius:24px;background:#0a1a33 url(foto.jpg) center/cover;border:2px solid var(--acc);flex:none}
+.idc h3{font-size:28px}
+.idc .sm{color:var(--mute);font-size:14px}
+.rows{margin-top:20px;display:grid}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:11px 0;border-top:1px solid var(--line);font-size:15px}
+.row dt{color:var(--mute)}.row dd{margin:0;font-weight:500}
+.bio p{margin:0 0 14px;font-size:17px;color:var(--chalk);max-width:62ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);font-size:14px}
+@media(max-width:900px){.pgrid{grid-template-columns:1fr}}
+</style>
+<section id="perfil"><div class="wrap">
+  <h2 data-i="pH">Perfil do scout</h2>
+  <div class="pgrid">
+    <div class="idc">
+      <div class="top"><div class="av" role="img" aria-label="Luis Felipe Carvalho"></div><div><h3>Luis Felipe Carvalho</h3><div class="sm" data-i="pSub">Scout · Analista de jogo · Analista de dados</div></div></div>
+      <dl class="rows">
+        <div class="row"><dt data-i="r1">Base</dt><dd data-i="r1v">Rio de Janeiro, Brasil</dd></div>
+        <div class="row"><dt data-i="r2">Scouting</dt><dd data-i="r2v">Curso de Scouting Nível 1 · Improve Sports</dd></div>
+        <div class="row"><dt data-i="r3">Treino</dt><dd data-i="r3v">Treinador Grau I – UEFA C (formação pausada)</dd></div>
+        <div class="row"><dt data-i="r4">Dados</dt><dd data-i="r4v">Tecnólogo em Ciência de Dados · MBA em Business Intelligence</dd></div>
+        <div class="row"><dt data-i="r5">Experiência</dt><dd data-i="r5v">Mais de 4 anos em dados e processos</dd></div>
+        <div class="row"><dt data-i="r6">Línguas</dt><dd data-i="r6v">Português (nativo) · Inglês (intermédio)</dd></div>
+        <div class="row"><dt data-i="r8">Mobilidade</dt><dd data-i="r8v">Disponível para mudança para Paços de Ferreira, Portugal</dd></div>
+        <div class="row"><dt data-i="r7">Mercados</dt><dd data-i="r7v">Brasil · Portugal · França</dd></div>
+      </dl>
+    </div>
+    <div class="bio">
+      <p data-i="b1">Junto duas formas de ver o jogo. No campo, leio comportamentos nas quatro fases, a reação ao erro e à pressão e a consistência em contextos adversos. Nos dados, construo perfis analíticos, rankings por posição e filtros de mercado que reduzem uma liga inteira a uma decisão.</p>
+      <p data-i="b2">Os meus relatórios cobrem o futebol de formação e sénior no Brasil, a 3.ª divisão francesa e o futebol distrital português, com observação presencial e em vídeo. Cada um termina numa recomendação objetiva e fundamentada.</p>
+      <div class="chips" id="comps"></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.sgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.sk svg{width:36px;height:36px;color:var(--acc)}
+.sk h3{font-size:24px;margin:12px 0 10px}
+.sk ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.sk li{padding-left:16px;position:relative;color:var(--chalk);font-size:15px}
+.sk li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--acc)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+@media(max-width:1000px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sgrid{grid-template-columns:1fr}}
+</style>
+<section id="competencias"><div class="wrap">
+  <h2 data-i="sH">Competências</h2>
+  <p class="lead" data-i="sL">O que entrego a um departamento de scouting, com base no trabalho apresentado nos relatórios abaixo.</p>
+  <div class="sgrid" id="skills"></div>
+  <div class="tools" id="tools"></div>
+</div></section>
+
+<style>
+#metodo{background:var(--bg2);border-block:1px solid var(--line)}
+.fun{display:grid;gap:12px;margin-top:28px}
+.st{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:16px;align-items:center}
+.st .lbl b{display:block;font:700 20px "Barlow Condensed",sans-serif}
+.st .lbl span{color:var(--mute);font-size:14px}
+.bar{height:44px;border-radius:12px;background:var(--bg);overflow:hidden}
+.bar i{display:flex;align-items:center;justify-content:flex-end;height:100%;padding:0 14px;background:linear-gradient(90deg,#1e4b8f,#2d63b5);font:800 22px "Barlow Condensed",sans-serif;font-style:normal;border-radius:12px;min-width:56px}
+.st.last .bar i{background:var(--acc);color:#fff}
+.note{color:var(--mute);font-size:14px;margin-top:16px}
+@media(max-width:640px){.st{grid-template-columns:1fr;gap:6px}}
+</style>
+<section id="metodo"><div class="wrap">
+  <h2 data-i="mH">Do mercado à decisão</h2>
+  <p class="lead" data-i="mL">O processo de recrutamento aplicado no relatório Jordan Morel: de 13 perfis no Championnat National a uma única recomendação.</p>
+  <div class="fun" id="fun"></div>
+  <p class="note" data-i="mN">Fonte: relatório de scouting Jordan Morel (março 2026). Cada etapa reduz a lista com observação em vídeo e filtros estatísticos.</p>
+</div></section>
+
+<style>
+.flt{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.flt button{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);font-weight:600;color:var(--mute)}
+.flt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.rc{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;text-align:left;padding:0;transition:transform .2s,border-color .2s}
+.rc:hover{transform:translateY(-3px);border-color:rgba(61,123,255,.7)}
+.th{position:relative;aspect-ratio:16/10;background:#08162d;overflow:hidden}
+.th canvas{width:100%;height:100%;display:block}
+.th .lk{position:absolute;top:10px;left:10px;display:flex;gap:6px;align-items:center;background:rgba(6,16,36,.85);padding:6px 10px;border-radius:999px;font-size:13px}
+.th .lk svg{width:14px;height:14px;color:var(--acc)}
+.th .pg{position:absolute;top:10px;right:10px;background:rgba(6,16,36,.85);padding:6px 10px;border-radius:999px;font-size:13px}
+.rb{padding:16px 18px 18px;display:grid;gap:6px;flex:1}
+.rb .ty{color:#8fb0ff;font-weight:600;font-size:14px}
+.rb h3{font-size:26px}
+.rb .meta{color:var(--mute);font-size:14px}
+.rb .ft{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.rb .ft span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.prot{margin-top:24px;display:flex;gap:12px;align-items:flex-start;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:14px 16px;color:var(--mute);font-size:14px}
+.prot svg{width:22px;height:22px;color:var(--acc);flex:none}
+@media(max-width:1000px){.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.rgrid{grid-template-columns:1fr}}
+</style>
+<section id="relatorios"><div class="wrap">
+  <h2 data-i="rH">Relatórios</h2>
+  <p class="lead" data-i="rL">Sete trabalhos reais de observação. Toque num relatório para o abrir no visualizador protegido.</p>
+  <div class="flt" id="flt"></div>
+  <div class="rgrid" id="grid"></div>
+  <div class="rgrid" style="margin-top:16px"><a class="card" href="CD_Nacional_x_AVS_Relatorio_de_Jogo.pdf" target="_blank" rel="noopener"><div class="th"></div><div class="bd"><span class="ty">Relatório de jogo</span><h3>CD Nacional x AVS</h3><p>Relatório de jogo em PDF</p></div></a></div><div class="prot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span data-i="pN">Conteúdo protegido: os relatórios são apresentados como imagens com marca d'água, sem ficheiro para descarregar, sem texto selecionável e com impressão e cópia bloqueadas. A reprodução sem autorização não é permitida.</span></div>
+</div></section>
+
+<style>
+#contacto{background:linear-gradient(135deg,#1f4fd1,#2f6bff);color:#fff}
+#contacto .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:28px;align-items:center}
+#contacto .lead{color:#dbe6ff}
+.cbox{background:#0a1a33;color:var(--ink);border-radius:22px;padding:22px;display:grid;gap:12px}
+.cbox .em{font:700 22px "Barlow Condensed",sans-serif;overflow-wrap:anywhere}
+.cbox .btn{justify-content:center}
+footer{padding:28px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:800px){#contacto .wrap{grid-template-columns:1fr}}
+</style>
+<section id="contacto"><div class="wrap">
+  <div><h2 data-i="cH">Vamos conversar</h2><p class="lead" data-i="cL">Disponível para projetos de scouting, observação de jogadores, relatórios de oposição e análise de mercado. Atualmente no Rio de Janeiro e disponível para mudança para Paços de Ferreira, Portugal.</p></div>
+  <div class="cbox">
+    <span class="sm" data-i="cE" style="color:var(--mute)">E-mail</span>
+    <span class="em">barbermanlife@gmail.com</span>
+    <button class="btn p" id="cp" data-i="cB">Copiar e-mail</button>
+    <a class="btn" href="mailto:barbermanlife@gmail.com" data-i="cM">Enviar e-mail</a>
+    <span class="sm" style="color:var(--mute);margin-top:6px">WhatsApp</span>
+    <span class="em">+351 924 720 099</span>
+    <a class="btn p" href="https://wa.me/351924720099" target="_blank" rel="noopener" data-i="cW">Conversar no WhatsApp</a>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Luis Felipe Carvalho</span><span data-i="fR">Todos os direitos reservados. Relatórios protegidos por direitos de autor.</span></div></footer>
+
+<style>
+#vw{position:fixed;inset:0;z-index:50;background:#050f22;display:none;flex-direction:column}
+#vw.on{display:flex}
+.vh{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);background:#0a1a33}
+.vh .tt{flex:1;min-width:0}
+.vh .tt b{display:block;font:700 20px "Barlow Condensed",sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vh .tt span{font-size:13px;color:var(--mute)}
+.ib{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);display:grid;place-items:center;font-size:20px;font-weight:600;flex:none}
+#pc{font-size:14px;color:var(--mute);min-width:4.5em;text-align:center}
+#vs{flex:1;overflow:auto;padding:18px 12px 60px;-webkit-overflow-scrolling:touch}
+.pages{margin:0 auto;display:grid;gap:16px;width:min(100%,var(--w,980px))}
+.pw{position:relative;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+.pw canvas{display:block;width:100%;height:100%}
+.pw .sh{position:absolute;inset:0}
+#vw.blur .pages{filter:blur(24px)}
+.vf{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:12px;color:var(--mute);padding:8px;background:linear-gradient(transparent,#050f22)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:#0a1a33;color:var(--ink);border:1px solid var(--acc);padding:12px 16px;border-radius:12px;z-index:60;transition:.25s;font-size:15px;max-width:90vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+<div id="vw" role="dialog" aria-modal="true" aria-labelledby="vt">
+  <div class="vh">
+    <div class="tt"><b id="vt"></b><span id="vm"></span></div>
+    <span id="pc"></span>
+    <button class="ib" id="zo" aria-label="Reduzir">−</button>
+    <button class="ib" id="zi" aria-label="Ampliar">+</button>
+    <button class="ib" id="vx" aria-label="Fechar">×</button>
+  </div>
+  <div id="vs"><div class="pages" id="pgs"></div></div>
+  <div class="vf" data-i="vF">Visualização protegida · © Luis Felipe Carvalho</div>
+</div>
+<div id="toast" role="status"></div>
+
+<script>
+{
+const T={
+pt:{nav1:"Perfil",nav2:"Competências",nav3:"Método",nav4:"Relatórios",nav5:"Contacto",avail:"Scouting · Análise de jogo · Dados",role:"Scout e analista de jogo com base em dados",
+intro:"Observo jogadores e equipas, presencialmente e em vídeo, e transformo o que vejo em relatórios claros para decisões de recrutamento. A formação em Ciência de Dados e Business Intelligence dá ao olhar de campo uma camada analítica.",
+k1:"relatórios publicados",k2:"países: BR · PT · FR",k3:"competições observadas",k4:"funil de recrutamento",cta1:"Ver relatórios",cta2:"Contactar",
+pH:"Perfil do scout",pSub:"Scout · Analista de jogo · Analista de dados",r1:"Base",r1v:"Rio de Janeiro, Brasil",r2:"Scouting",r2v:"Curso de Scouting Nível 1 · Improve Sports",r3:"Treino",r3v:"Treinador Grau I – UEFA C (formação pausada)",r4:"Dados",r4v:"Tecnólogo em Ciência de Dados · MBA em Business Intelligence",r5:"Experiência",r5v:"Mais de 4 anos em dados e processos",r6:"Línguas",r6v:"Português (nativo) · Inglês (intermédio)",r7:"Mercados",r7v:"Brasil · Portugal · França",r8:"Mobilidade",r8v:"Disponível para mudança para Paços de Ferreira, Portugal",
+b1:"Junto duas formas de ver o jogo. No campo, leio comportamentos nas quatro fases, a reação ao erro e à pressão e a consistência em contextos adversos. Nos dados, construo perfis analíticos, rankings por posição e filtros de mercado que reduzem uma liga inteira a uma decisão.",
+b2:"Os meus relatórios cobrem o futebol de formação e sénior no Brasil, a 3.ª divisão francesa e o futebol distrital português, com observação presencial e em vídeo. Cada um termina numa recomendação objetiva e fundamentada.",
+sH:"Competências",sL:"O que entrego a um departamento de scouting, com base no trabalho apresentado nos relatórios abaixo.",
+mH:"Do mercado à decisão",mL:"O processo de recrutamento aplicado no relatório Jordan Morel: de 13 perfis no Championnat National a uma única recomendação.",mN:"Fonte: relatório de scouting Jordan Morel (março 2026). Cada etapa reduz a lista com observação em vídeo e filtros estatísticos.",
+rH:"Relatórios",rL:"Sete trabalhos reais de observação. Toque num relatório para o abrir no visualizador protegido.",
+pN:"Conteúdo protegido: os relatórios são apresentados como imagens com marca d'água, sem ficheiro para descarregar, sem texto selecionável e com impressão e cópia bloqueadas. A reprodução sem autorização não é permitida.",
+cH:"Vamos conversar",cL:"Disponível para projetos de scouting, observação de jogadores, relatórios de oposição e análise de mercado. Atualmente no Rio de Janeiro e disponível para mudança para Paços de Ferreira, Portugal.",cE:"E-mail",cB:"Copiar e-mail",cM:"Enviar e-mail",cW:"Conversar no WhatsApp",fR:"Todos os direitos reservados. Relatórios protegidos por direitos de autor.",vF:"Visualização protegida · © Luis Felipe Carvalho",
+all:"Todos",player:"Jogador",match:"Jogo e oposição",rec:"Recrutamento",pages:n=>n+(n>1?" págs.":" pág."),live:"Presencial",video:"Vídeo",open:"Abrir",
+blocked:"Conteúdo protegido. Cópia, impressão e gravação estão bloqueadas.",copied:"E-mail copiado.",page:(a,b)=>a+" / "+b},
+en:{nav1:"Profile",nav2:"Skills",nav3:"Method",nav4:"Reports",nav5:"Contact",avail:"Scouting · Match analysis · Data",role:"Data-driven scout and match analyst",
+intro:"I watch players and teams, live and on video, and turn what I see into clear reports for recruitment decisions. A background in Data Science and Business Intelligence adds an analytical layer to the eye on the pitch.",
+k1:"published reports",k2:"countries: BR · PT · FR",k3:"competitions scouted",k4:"recruitment funnel",cta1:"View reports",cta2:"Get in touch",
+pH:"Scout profile",pSub:"Scout · Match analyst · Data analyst",r1:"Based in",r1v:"Rio de Janeiro, Brazil",r2:"Scouting",r2v:"Scouting Level 1 course · Improve Sports",r3:"Coaching",r3v:"Coach Level I – UEFA C (on hold)",r4:"Data",r4v:"Data Science technologist · MBA in Business Intelligence",r5:"Experience",r5v:"4+ years in data and processes",r6:"Languages",r6v:"Portuguese (native) · English (intermediate)",r7:"Markets",r7v:"Brazil · Portugal · France",r8:"Relocation",r8v:"Open to relocating to Paços de Ferreira, Portugal",
+b1:"I combine two ways of reading the game. On the pitch, I read behaviour across the four phases, the reaction to mistakes and pressure, and consistency in hostile contexts. In the data, I build analytical profiles, positional rankings and market filters that narrow a whole league down to one decision.",
+b2:"My reports cover youth and senior football in Brazil, the French third tier and Portuguese regional football, scouted live and on video. Each one ends with a clear, evidence-based recommendation.",
+sH:"Skills",sL:"What I bring to a scouting department, based on the work shown in the reports below.",
+mH:"From market to decision",mL:"The recruitment process used in the Jordan Morel report: from 13 profiles in the Championnat National to a single recommendation.",mN:"Source: Jordan Morel scouting report (March 2026). Each stage narrows the list through video scouting and statistical filters.",
+rH:"Reports",rL:"Seven real scouting assignments. Tap a report to open it in the protected viewer.",
+pN:"Protected content: reports are shown as watermarked images, with no file to download, no selectable text, and printing and copying blocked. Reproduction without permission is not allowed.",
+cH:"Let's talk",cL:"Available for scouting projects, player observation, opposition reports and market analysis. Currently in Rio de Janeiro and open to relocating to Paços de Ferreira, Portugal.",cE:"Email",cB:"Copy email",cM:"Send email",cW:"Chat on WhatsApp",fR:"All rights reserved. Reports protected by copyright.",vF:"Protected view · © Luis Felipe Carvalho",
+all:"All",player:"Player",match:"Match & opposition",rec:"Recruitment",pages:n=>n+(n>1?" pages":" page"),live:"Live",video:"Video",open:"Open",
+blocked:"Protected content. Copying, printing and saving are blocked.",copied:"Email copied.",page:(a,b)=>a+" / "+b}};
+
+const SK=[
+{ic:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>',pt:["Scouting de jogadores",["Relatórios individuais de observação","Avaliação A–E de desempenho","Prontidão vs potencial","Necessidade de perfil e encaixe tático"]],en:["Player scouting",["Individual observation reports","A–E performance grading","Readiness vs potential","Profile need and tactical fit"]]},
+{ic:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 4v16M3 12h4M17 12h4"/>',pt:["Análise de jogo e oposição",["Sistemas e organização coletiva","Momentos e fases do jogo","Alertas individuais e plano de jogo","Recomendações de treino"]],en:["Match & opposition analysis",["Systems and team organisation","Game moments and phases","Individual alerts and game plan","Training recommendations"]]},
+{ic:'<path d="M3 5h18l-7 8v6l-4 2v-8z"/>',pt:["Recrutamento e mercado",["Diagnóstico de necessidades do plantel","Definição do perfil-tipo","Long list, short list e equipa sombra","Risco, contrato e viabilidade"]],en:["Recruitment & market",["Squad needs diagnosis","Target profile definition","Long list, short list and shadow team","Risk, contract and feasibility"]]},
+{ic:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',pt:["Análise de dados",["Perfis analíticos (escala 0–100)","Rankings por posição na liga","Filtros estatísticos de mercado","Matriz SWOT e síntese de perfil"]],en:["Data analysis",["Analytical profiles (0–100 scale)","Positional league rankings","Statistical market filters","SWOT matrix and profile synthesis"]]}];
+const TOOLS={pt:["Observação presencial","Análise em vídeo","Notion","Transfermarkt","Business Intelligence"],en:["Live scouting","Video analysis","Notion","Transfermarkt","Business Intelligence"]};
+const COMPS=["Brasileirão Série B","Brasileiro Sub-20 · Série A","Carioca Sub-20 B1","Championnat National (FRA)","AF Porto · Divisão de Elite"];
+const FUN={pt:[["Análise de contexto","jogos do CD Nacional",3],["Varrimento de mercado","perfis no Championnat National",13],["Long list","jogadores observados em vídeo",8],["Short list","finalistas em observação profunda",3],["Equipa sombra","recomendação final: contratar",1]],
+en:[["Context analysis","CD Nacional matches",3],["Market sweep","profiles in the Championnat National",13],["Long list","players scouted on video",8],["Short list","finalists in deep observation",3],["Shadow team","final recommendation: sign",1]]};
+
+const R=[
+{id:"morel",n:15,pad:2,w:1150,h:1627,cat:"rec",mode:"video",date:"03/2026",pt:{ty:"Relatório de recrutamento",t:"Jordan Morel",m:"US Orléans · Championnat National (FRA) · Médio box-to-box",f:["Equipa sombra","7 jogos observados"]},en:{ty:"Recruitment report",t:"Jordan Morel",m:"US Orléans · Championnat National (FRA) · Box-to-box midfielder",f:["Shadow team","7 matches scouted"]}},
+{id:"freamunde",n:10,pad:2,w:1150,h:1627,cat:"match",mode:"live",date:"08/02/2026",pt:{ty:"Relatório de jogo e oposição",t:"SC Freamunde x FC Termas",m:"AF Porto · Divisão de Elite · Jornada 20 · 0-0",f:["Plano de jogo","Ratings individuais"]},en:{ty:"Match & opposition report",t:"SC Freamunde v FC Termas",m:"AF Porto · Elite Division · Round 20 · 0-0",f:["Game plan","Player ratings"]}},
+{id:"kauan",n:2,pad:1,w:1500,h:1061,cat:"player",mode:"video",date:"21/05/2026",pt:{ty:"Relatório de jogador",t:"Kauan Toledo",m:"Botafogo · Brasileiro Sub-20 Série A · Extremo vertical",f:["Perfil analítico","Prontidão e potencial"]},en:{ty:"Player report",t:"Kauan Toledo",m:"Botafogo · Brasileiro U20 Série A · Direct winger",f:["Analytical profile","Readiness & potential"]}},
+{id:"hiury",n:1,pad:1,w:1500,h:1061,cat:"player",mode:"live",date:"13/05/2026",pt:{ty:"Relatório de jogador",t:"Hiury",m:"Macaé U20 · Carioca Sub-20 B1 · Defesa central esquerdo",f:["Sub-20","90 minutos"]},en:{ty:"Player report",t:"Hiury",m:"Macaé U20 · Carioca U20 B1 · Left centre-back",f:["U20","90 minutes"]}},
+{id:"dodo",n:1,pad:1,w:1500,h:1061,cat:"player",mode:"video",date:"02/05/2026",pt:{ty:"Relatório de jogador",t:"Dodô",m:"Náutico · Brasileirão Série B · Médio ofensivo",f:["Jornada 7","87 minutos"]},en:{ty:"Player report",t:"Dodô",m:"Náutico · Brasileirão Série B · Attacking midfielder",f:["Round 7","87 minutes"]}},
+{id:"cristiano",n:1,pad:1,w:1500,h:844,cat:"player",mode:"video",date:"26/04/2026",pt:{ty:"Relatório de jogador",t:"Cristiano",m:"Atlético-GO · Brasileirão Série B · Médio central",f:["Jornada 6","90 minutos"]},en:{ty:"Player report",t:"Cristiano",m:"Atlético-GO · Brasileirão Série B · Central midfielder",f:["Round 6","90 minutes"]}}];
+
+let L="pt",F="all";
+try{L=localStorage.getItem("lfc-lang")||"pt"}catch(e){}
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const src=(r,i,th)=>(th?"t/":"p/")+r.id+"-"+String(i).padStart(r.pad,"0")+".jpg";
+const lock='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
+
+async function paint(cv,url,cover){
+  try{
+    const b=await (await fetch(url)).blob();const bm=await createImageBitmap(b);
+    const c=cv.getContext("2d");
+    if(cover){const W=cv.clientWidth*devicePixelRatio,H=cv.clientHeight*devicePixelRatio;cv.width=W;cv.height=H;const s=Math.max(W/bm.width,H/bm.height);c.drawImage(bm,0,0,bm.width,bm.height,0,0,bm.width*s,bm.height*s)}
+    else{cv.width=bm.width;cv.height=bm.height;c.drawImage(bm,0,0);
+      c.save();c.font="600 "+Math.round(bm.width*.012)+"px Barlow,sans-serif";c.fillStyle="rgba(30,70,170,.6)";c.textAlign="right";
+      c.fillText((L=="pt"?"Visualizado em ":"Viewed on ")+new Date().toLocaleString(L=="pt"?"pt-PT":"en-GB")+" · © Luis Felipe Carvalho",bm.width-16,Math.round(bm.width*.02));c.restore()}
+    bm.close&&bm.close();
+  }catch(e){}
+}
+
+function render(){
+  const t=T[L];document.documentElement.lang=L=="pt"?"pt-PT":"en";
+  document.querySelectorAll("[data-i]").forEach(e=>{const v=t[e.dataset.i];if(typeof v=="string")e.textContent=v});
+  $("lpt").setAttribute("aria-pressed",L=="pt");$("len").setAttribute("aria-pressed",L=="en");
+  $("skills").innerHTML=SK.map(s=>`<div class="sk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${s.ic}</svg><h3>${s[L][0]}</h3><ul>${s[L][1].map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
+  $("tools").innerHTML=TOOLS[L].map(x=>`<span class="chip">${x}</span>`).join("");
+  $("comps").innerHTML=COMPS.map(x=>`<span class="chip">${x}</span>`).join("");
+  $("fun").innerHTML=FUN[L].map((s,i,a)=>`<div class="st${i==a.length-1?" last":""}"><div class="lbl"><b>${s[0]}</b><span>${s[1]}</span></div><div class="bar"><i style="width:${Math.max(6,s[2]/13*100)}%">${s[2]}</i></div></div>`).join("");
+  $("flt").innerHTML=["all","player","match","rec"].map(k=>`<button data-f="${k}" aria-pressed="${F==k}">${t[k]}</button>`).join("");
+  const list=R.filter(r=>F=="all"||r.cat==F);
+  $("grid").innerHTML=list.map(r=>{const d=r[L];return `<button class="rc" data-r="${r.id}" aria-label="${t.open}: ${esc(d.t)}"><div class="th"><canvas data-th="${r.id}"></canvas><span class="lk">${lock}${r.mode=="live"?t.live:t.video} · ${r.date}</span><span class="pg">${t.pages(r.n)}</span></div><div class="rb"><span class="ty">${d.ty}</span><h3>${esc(d.t)}</h3><span class="meta">${esc(d.m)}</span><div class="ft">${d.f.map(x=>`<span>${x}</span>`).join("")}</div></div></button>`}).join("");
+  document.querySelectorAll("canvas[data-th]").forEach(cv=>{const r=R.find(x=>x.id==cv.dataset.th);paint(cv,src(r,1,1),1)});
+}
+
+$("lpt").onclick=()=>{L="pt";try{localStorage.setItem("lfc-lang",L)}catch(e){}render()};
+$("len").onclick=()=>{L="en";try{localStorage.setItem("lfc-lang",L)}catch(e){}render()};
+$("flt").onclick=e=>{const b=e.target.closest("[data-f]");if(b){F=b.dataset.f;render()}};
+
+/* viewer */
+let cur=null,zoom=1,io=null,lastFocus=null;
+function openR(id){
+  cur=R.find(r=>r.id==id);if(!cur)return;lastFocus=document.activeElement;
+  const d=cur[L];$("vt").textContent=d.t;$("vm").textContent=d.ty+" · "+d.m;
+  zoom=1;setZ();
+  $("pgs").innerHTML=Array.from({length:cur.n},(_,i)=>`<div class="pw" data-p="${i+1}" style="aspect-ratio:${cur.w}/${cur.h}"><canvas></canvas><div class="sh"></div></div>`).join("");
+  io&&io.disconnect();
+  io=new IntersectionObserver(es=>es.forEach(en=>{const cv=en.target.querySelector("canvas");
+    if(en.isIntersecting){if(!cv.dataset.ok){cv.dataset.ok=1;paint(cv,src(cur,+en.target.dataset.p))}}
+    else if(cv.dataset.ok){cv.width=0;cv.height=0;delete cv.dataset.ok}}),{root:$("vs"),rootMargin:"120% 0px"});
+  document.querySelectorAll(".pw").forEach(p=>io.observe(p));
+  $("vw").classList.add("on");document.body.style.overflow="hidden";$("vs").scrollTop=0;upd();$("vx").focus();
+}
+function closeR(){$("vw").classList.remove("on");document.body.style.overflow="";io&&io.disconnect();$("pgs").innerHTML="";cur=null;lastFocus&&lastFocus.focus()}
+function setZ(){const base=cur&&cur.w>cur.h?1180:820;$("pgs").style.setProperty("--w",Math.round(base*zoom)+"px")}
+function upd(){if(!cur)return;const ps=[...document.querySelectorAll(".pw")],top=$("vs").scrollTop+$("vs").clientHeight/3;let n=1;ps.forEach(p=>{if(p.offsetTop<=top)n=+p.dataset.p});$("pc").textContent=T[L].page(n,cur.n)}
+$("grid").onclick=e=>{const b=e.target.closest("[data-r]");if(b)openR(b.dataset.r)};
+$("vx").onclick=closeR;
+$("zi").onclick=()=>{zoom=Math.min(2.2,zoom+.3);setZ()};
+$("zo").onclick=()=>{zoom=Math.max(.7,zoom-.3);setZ()};
+$("vs").addEventListener("scroll",upd,{passive:true});
+
+/* protection */
+const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.k);toast.k=setTimeout(()=>t.classList.remove("on"),2200)};
+const no=e=>{e.preventDefault();toast(T[L].blocked)};
+["contextmenu","dragstart","selectstart","cut","paste"].forEach(ev=>document.addEventListener(ev,e=>{if(ev=="paste")return;e.preventDefault();if(ev=="contextmenu")toast(T[L].blocked)}));
+document.addEventListener("copy",e=>{e.preventDefault();try{e.clipboardData.setData("text/plain","© Luis Felipe Carvalho — conteúdo protegido / protected content")}catch(x){}toast(T[L].blocked)});
+document.addEventListener("keydown",e=>{
+  const k=(e.key||"").toLowerCase();
+  if((e.ctrlKey||e.metaKey)&&["s","p","c","u","a","x"].includes(k))return no(e);
+  if(k=="f12"||((e.ctrlKey||e.metaKey)&&e.shiftKey&&["i","j","c","s"].includes(k)))return no(e);
+  if(k=="escape"&&cur)closeR();
+  if(cur&&(k=="arrowdown"||k=="arrowright")){$("vs").scrollBy({top:$("vs").clientHeight*.8,behavior:"smooth"})}
+  if(cur&&(k=="arrowup"||k=="arrowleft")){$("vs").scrollBy({top:-$("vs").clientHeight*.8,behavior:"smooth"})}
+});
+document.addEventListener("keyup",e=>{if(e.key=="PrintScreen"){try{navigator.clipboard.writeText("© Luis Felipe Carvalho")}catch(x){}no(e)}});
+addEventListener("blur",()=>$("vw").classList.add("blur"));
+addEventListener("focus",()=>$("vw").classList.remove("blur"));
+document.addEventListener("visibilitychange",()=>$("vw").classList.toggle("blur",document.hidden));
+addEventListener("beforeprint",()=>{document.body.style.display="none"});
+addEventListener("afterprint",()=>{document.body.style.display=""});
+
+$("cp").onclick=async()=>{try{await navigator.clipboard.writeText("barbermanlife@gmail.com");toast(T[L].copied)}catch(e){toast("barbermanlife@gmail.com")}};
+
+render();
+}
+</script>
+</body>
+</html>
