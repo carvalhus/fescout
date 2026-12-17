@@ -77,7 +77,7 @@ nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
     <div class="kpis">
       <div class="kpi"><b>7</b><span data-i="k1">relatórios publicados</span></div>
       <div class="kpi"><b>3</b><span data-i="k2">países: BR · PT · FR</span></div>
-      <div class="kpi"><b>5</b><span data-i="k3">competições observadas</span></div>
+      <div class="kpi"><b>6</b><span data-i="k3">competições observadas</span></div>
       <div class="kpi"><b>13→1</b><span data-i="k4">funil de recrutamento</span></div>
     </div>
     <div class="cta"><a class="btn p" href="#relatorios" data-i="cta1">Ver relatórios</a><a class="btn" href="#contacto" data-i="cta2">Contactar</a></div>
@@ -207,7 +207,7 @@ nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
   <p class="lead" data-i="rL">Sete trabalhos reais de observação. Toque num relatório para o abrir no visualizador protegido.</p>
   <div class="flt" id="flt"></div>
   <div class="rgrid" id="grid"></div>
-  <div class="rgrid" style="margin-top:16px"><a class="card" href="CD_Nacional_x_AVS_Relatorio_de_Jogo.pdf" target="_blank" rel="noopener"><div class="th"></div><div class="bd"><span class="ty">Relatório de jogo</span><h3>CD Nacional x AVS</h3><p>Relatório de jogo em PDF</p></div></a></div><div class="prot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span data-i="pN">Conteúdo protegido: os relatórios são apresentados como imagens com marca d'água, sem ficheiro para descarregar, sem texto selecionável e com impressão e cópia bloqueadas. A reprodução sem autorização não é permitida.</span></div>
+  <div class="prot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span data-i="pN">Conteúdo protegido: os relatórios são apresentados como imagens com marca d'água, sem ficheiro para descarregar, sem texto selecionável e com impressão e cópia bloqueadas. A reprodução sem autorização não é permitida.</span></div>
 </div></section>
 
 <style>
@@ -281,7 +281,7 @@ mH:"Do mercado à decisão",mL:"O processo de recrutamento aplicado no relatóri
 rH:"Relatórios",rL:"Sete trabalhos reais de observação. Toque num relatório para o abrir no visualizador protegido.",
 pN:"Conteúdo protegido: os relatórios são apresentados como imagens com marca d'água, sem ficheiro para descarregar, sem texto selecionável e com impressão e cópia bloqueadas. A reprodução sem autorização não é permitida.",
 cH:"Vamos conversar",cL:"Disponível para projetos de scouting, observação de jogadores, relatórios de oposição e análise de mercado. Atualmente no Rio de Janeiro e disponível para mudança para Paços de Ferreira, Portugal.",cE:"E-mail",cB:"Copiar e-mail",cM:"Enviar e-mail",cW:"Conversar no WhatsApp",fR:"Todos os direitos reservados. Relatórios protegidos por direitos de autor.",vF:"Visualização protegida · © Luis Felipe Carvalho",
-all:"Todos",player:"Jogador",match:"Jogo e oposição",rec:"Recrutamento",pages:n=>n+(n>1?" págs.":" pág."),live:"Presencial",video:"Vídeo",open:"Abrir",
+all:"Todos",player:"Jogador",match:"Jogo e oposição",rec:"Recrutamento",pages:n=>n+(n>1?" págs.":" pág."),live:"Presencial",video:"Vídeo",rep:"Relatório",open:"Abrir",
 blocked:"Conteúdo protegido. Cópia, impressão e gravação estão bloqueadas.",copied:"E-mail copiado.",page:(a,b)=>a+" / "+b},
 en:{nav1:"Profile",nav2:"Skills",nav3:"Method",nav4:"Reports",nav5:"Contact",avail:"Scouting · Match analysis · Data",role:"Data-driven scout and match analyst",
 intro:"I watch players and teams, live and on video, and turn what I see into clear reports for recruitment decisions. A background in Data Science and Business Intelligence adds an analytical layer to the eye on the pitch.",
@@ -294,7 +294,7 @@ mH:"From market to decision",mL:"The recruitment process used in the Jordan More
 rH:"Reports",rL:"Seven real scouting assignments. Tap a report to open it in the protected viewer.",
 pN:"Protected content: reports are shown as watermarked images, with no file to download, no selectable text, and printing and copying blocked. Reproduction without permission is not allowed.",
 cH:"Let's talk",cL:"Available for scouting projects, player observation, opposition reports and market analysis. Currently in Rio de Janeiro and open to relocating to Paços de Ferreira, Portugal.",cE:"Email",cB:"Copy email",cM:"Send email",cW:"Chat on WhatsApp",fR:"All rights reserved. Reports protected by copyright.",vF:"Protected view · © Luis Felipe Carvalho",
-all:"All",player:"Player",match:"Match & opposition",rec:"Recruitment",pages:n=>n+(n>1?" pages":" page"),live:"Live",video:"Video",open:"Open",
+all:"All",player:"Player",match:"Match & opposition",rec:"Recruitment",pages:n=>n+(n>1?" pages":" page"),live:"Live",video:"Video",rep:"Report",open:"Open",
 blocked:"Protected content. Copying, printing and saving are blocked.",copied:"Email copied.",page:(a,b)=>a+" / "+b}};
 
 const SK=[
@@ -303,12 +303,13 @@ const SK=[
 {ic:'<path d="M3 5h18l-7 8v6l-4 2v-8z"/>',pt:["Recrutamento e mercado",["Diagnóstico de necessidades do plantel","Definição do perfil-tipo","Long list, short list e equipa sombra","Risco, contrato e viabilidade"]],en:["Recruitment & market",["Squad needs diagnosis","Target profile definition","Long list, short list and shadow team","Risk, contract and feasibility"]]},
 {ic:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',pt:["Análise de dados",["Perfis analíticos (escala 0–100)","Rankings por posição na liga","Filtros estatísticos de mercado","Matriz SWOT e síntese de perfil"]],en:["Data analysis",["Analytical profiles (0–100 scale)","Positional league rankings","Statistical market filters","SWOT matrix and profile synthesis"]]}];
 const TOOLS={pt:["Observação presencial","Análise em vídeo","Notion","Transfermarkt","Business Intelligence"],en:["Live scouting","Video analysis","Notion","Transfermarkt","Business Intelligence"]};
-const COMPS=["Brasileirão Série B","Brasileiro Sub-20 · Série A","Carioca Sub-20 B1","Championnat National (FRA)","AF Porto · Divisão de Elite"];
+const COMPS=["Liga Portugal Betclic","Brasileirão Série B","Brasileiro Sub-20 · Série A","Carioca Sub-20 B1","Championnat National (FRA)","AF Porto · Divisão de Elite"];
 const FUN={pt:[["Análise de contexto","jogos do CD Nacional",3],["Varrimento de mercado","perfis no Championnat National",13],["Long list","jogadores observados em vídeo",8],["Short list","finalistas em observação profunda",3],["Equipa sombra","recomendação final: contratar",1]],
 en:[["Context analysis","CD Nacional matches",3],["Market sweep","profiles in the Championnat National",13],["Long list","players scouted on video",8],["Short list","finalists in deep observation",3],["Shadow team","final recommendation: sign",1]]};
 
 const R=[
 {id:"morel",n:15,pad:2,w:1150,h:1627,cat:"rec",mode:"video",date:"03/2026",pt:{ty:"Relatório de recrutamento",t:"Jordan Morel",m:"US Orléans · Championnat National (FRA) · Médio box-to-box",f:["Equipa sombra","7 jogos observados"]},en:{ty:"Recruitment report",t:"Jordan Morel",m:"US Orléans · Championnat National (FRA) · Box-to-box midfielder",f:["Shadow team","7 matches scouted"]}},
+{id:"avs",n:3,pad:1,w:1150,h:1627,cat:"match",mode:"none",date:"02/05/2026",pt:{ty:"Jogo e oposição · CD Nacional",t:"CD Nacional x AVS",m:"Liga Portugal Betclic · Jornada 32 · Derrota 1-2",f:["Análise coletiva","Destaques individuais"]},en:{ty:"Match & opposition · CD Nacional",t:"CD Nacional v AVS",m:"Liga Portugal Betclic · Round 32 · Lost 1-2",f:["Collective analysis","Player highlights"]}},
 {id:"freamunde",n:10,pad:2,w:1150,h:1627,cat:"match",mode:"live",date:"08/02/2026",pt:{ty:"Relatório de jogo e oposição",t:"SC Freamunde x FC Termas",m:"AF Porto · Divisão de Elite · Jornada 20 · 0-0",f:["Plano de jogo","Ratings individuais"]},en:{ty:"Match & opposition report",t:"SC Freamunde v FC Termas",m:"AF Porto · Elite Division · Round 20 · 0-0",f:["Game plan","Player ratings"]}},
 {id:"kauan",n:2,pad:1,w:1500,h:1061,cat:"player",mode:"video",date:"21/05/2026",pt:{ty:"Relatório de jogador",t:"Kauan Toledo",m:"Botafogo · Brasileiro Sub-20 Série A · Extremo vertical",f:["Perfil analítico","Prontidão e potencial"]},en:{ty:"Player report",t:"Kauan Toledo",m:"Botafogo · Brasileiro U20 Série A · Direct winger",f:["Analytical profile","Readiness & potential"]}},
 {id:"hiury",n:1,pad:1,w:1500,h:1061,cat:"player",mode:"live",date:"13/05/2026",pt:{ty:"Relatório de jogador",t:"Hiury",m:"Macaé U20 · Carioca Sub-20 B1 · Defesa central esquerdo",f:["Sub-20","90 minutos"]},en:{ty:"Player report",t:"Hiury",m:"Macaé U20 · Carioca U20 B1 · Left centre-back",f:["U20","90 minutes"]}},
@@ -329,7 +330,7 @@ async function paint(cv,url,cover){
     if(cover){const W=cv.clientWidth*devicePixelRatio,H=cv.clientHeight*devicePixelRatio;cv.width=W;cv.height=H;const s=Math.max(W/bm.width,H/bm.height);c.drawImage(bm,0,0,bm.width,bm.height,0,0,bm.width*s,bm.height*s)}
     else{cv.width=bm.width;cv.height=bm.height;c.drawImage(bm,0,0);
       c.save();c.font="600 "+Math.round(bm.width*.012)+"px Barlow,sans-serif";c.fillStyle="rgba(30,70,170,.6)";c.textAlign="right";
-      c.fillText((L=="pt"?"Visualizado em ":"Viewed on ")+new Date().toLocaleString(L=="pt"?"pt-PT":"en-GB")+" · © Luis Felipe Carvalho",bm.width-16,Math.round(bm.width*.02));c.restore()}
+      const tx=(L=="pt"?"Visualizado em ":"Viewed on ")+new Date().toLocaleString(L=="pt"?"pt-PT":"en-GB")+" · © Luis Felipe Carvalho";c.lineWidth=4;c.strokeStyle="rgba(255,255,255,.9)";c.strokeText(tx,bm.width-16,Math.round(bm.width*.02));c.fillText(tx,bm.width-16,Math.round(bm.width*.02));c.restore()}
     bm.close&&bm.close();
   }catch(e){}
 }
@@ -344,7 +345,7 @@ function render(){
   $("fun").innerHTML=FUN[L].map((s,i,a)=>`<div class="st${i==a.length-1?" last":""}"><div class="lbl"><b>${s[0]}</b><span>${s[1]}</span></div><div class="bar"><i style="width:${Math.max(6,s[2]/13*100)}%">${s[2]}</i></div></div>`).join("");
   $("flt").innerHTML=["all","player","match","rec"].map(k=>`<button data-f="${k}" aria-pressed="${F==k}">${t[k]}</button>`).join("");
   const list=R.filter(r=>F=="all"||r.cat==F);
-  $("grid").innerHTML=list.map(r=>{const d=r[L];return `<button class="rc" data-r="${r.id}" aria-label="${t.open}: ${esc(d.t)}"><div class="th"><canvas data-th="${r.id}"></canvas><span class="lk">${lock}${r.mode=="live"?t.live:t.video} · ${r.date}</span><span class="pg">${t.pages(r.n)}</span></div><div class="rb"><span class="ty">${d.ty}</span><h3>${esc(d.t)}</h3><span class="meta">${esc(d.m)}</span><div class="ft">${d.f.map(x=>`<span>${x}</span>`).join("")}</div></div></button>`}).join("");
+  $("grid").innerHTML=list.map(r=>{const d=r[L];return `<button class="rc" data-r="${r.id}" aria-label="${t.open}: ${esc(d.t)}"><div class="th"><canvas data-th="${r.id}"></canvas><span class="lk">${lock}${r.mode=="live"?t.live:r.mode=="video"?t.video:t.rep} · ${r.date}</span><span class="pg">${t.pages(r.n)}</span></div><div class="rb"><span class="ty">${d.ty}</span><h3>${esc(d.t)}</h3><span class="meta">${esc(d.m)}</span><div class="ft">${d.f.map(x=>`<span>${x}</span>`).join("")}</div></div></button>`}).join("");
   document.querySelectorAll("canvas[data-th]").forEach(cv=>{const r=R.find(x=>x.id==cv.dataset.th);paint(cv,src(r,1,1),1)});
 }
 
