@@ -1,0 +1,30 @@
+name: Extract portfolio
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -l scout-portfolio__1.zip
+          rm -rf p t index.html foto.jpg
+          find . -maxdepth 1 -iname '*.pdf' -delete
+          unzip -o scout-portfolio__1.zip
+          rm -f scout-portfolio__1.zip .github/workflows/extract.yml
+          rmdir .github/workflows .github || true
+          find . -path ./.git -prune -o -iname '*.pdf' -print -delete
+          ls -la
+          ls p | grep -i avs
+          ls t | grep -i avs
+          ls p/avs-1.* p/avs-2.* p/avs-3.* t/avs-1.*
+          test -f index.html
+          test -f foto.jpg
+          if grep -qi '\.pdf' index.html; then grep -ni '\.pdf' index.html; exit 1; fi
+          test -z "$(find . -path ./.git -prune -o -iname '*.pdf' -print)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Substituir portfólio pela fonte única sem PDF (card AVS em imagens)"
+          git push
